@@ -1,0 +1,235 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* SketchMentor Mathematical AI Theme - Light Mode */
+    --background: 252 252 255;
+    --foreground: 15 23 42;
+    
+    --card: 255 255 255;
+    --card-foreground: 15 23 42;
+    
+    --popover: 255 255 255;
+    --popover-foreground: 15 23 42;
+    
+    /* Mathematical color palette inspired by formulas and equations */
+    --primary: 99 102 241; /* Indigo for mathematical precision */
+    --primary-foreground: 255 255 255;
+    --primary-glow: 129 140 248;
+    --primary-variant: 67 56 202;
+    
+    --secondary: 241 245 249;
+    --secondary-foreground: 15 23 42;
+    
+    --muted: 248 250 252;
+    --muted-foreground: 100 116 139;
+    
+    --accent: 168 85 247; /* Purple accent for mathematical symbols */
+    --accent-foreground: 255 255 255;
+    --accent-variant: 147 51 234;
+    
+    --destructive: 239 68 68;
+    --destructive-foreground: 255 255 255;
+    
+    --border: 226 232 240;
+    --input: 241 245 249;
+    --ring: 99 102 241;
+    
+    /* Mathematical theme enhancements */
+    --math-gold: 245 158 11; /* For important mathematical constants */
+    --math-cyan: 6 182 212; /* For functions and operations */
+    --math-emerald: 16 185 129; /* For solutions and results */
+    --math-rose: 244 63 94; /* For variables and unknowns */
+    
+    --radius: 0.875rem;
+    
+    /* Chat specific colors */
+    --chat-user: 139 92 246;
+    --chat-user-foreground: 255 255 255;
+    --chat-assistant: 248 250 252;
+    --chat-assistant-foreground: 15 23 42;
+    --chat-input: 255 255 255;
+    --chat-input-border: 226 232 240;
+    
+    /* Sidebar colors */
+    --sidebar-background: 248 250 252;
+    --sidebar-foreground: 15 23 42;
+    --sidebar-primary: 139 92 246;
+    --sidebar-primary-foreground: 255 255 255;
+    --sidebar-accent: 241 245 249;
+    --sidebar-accent-foreground: 15 23 42;
+    --sidebar-border: 226 232 240;
+    --sidebar-ring: 139 92 246;
+    
+    /* Mathematical Gradients */
+    --gradient-primary: linear-gradient(135deg, rgb(99 102 241), rgb(129 140 248));
+    --gradient-secondary: linear-gradient(135deg, rgb(168 85 247), rgb(147 51 234));
+    --gradient-chat: linear-gradient(135deg, rgb(99 102 241 / 0.08), rgb(129 140 248 / 0.04));
+    --gradient-glow: linear-gradient(135deg, rgb(99 102 241 / 0.3), rgb(129 140 248 / 0.2));
+    --gradient-math: linear-gradient(135deg, rgb(99 102 241), rgb(168 85 247), rgb(6 182 212));
+    --gradient-formula: linear-gradient(90deg, rgb(245 158 11 / 0.1), rgb(16 185 129 / 0.1));
+    
+    /* Mathematical Shadows */
+    --shadow-elegant: 0 12px 35px -8px rgb(99 102 241 / 0.25);
+    --shadow-glow: 0 0 45px rgb(129 140 248 / 0.4);
+    --shadow-chat: 0 3px 12px rgb(0 0 0 / 0.08);
+    --shadow-formula: 0 8px 25px -5px rgb(168 85 247 / 0.2);
+    
+    /* Mathematical Animations */
+    --transition-smooth: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --transition-elastic: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  }
+
+  .dark {
+    /* SketchMentor Mathematical AI Theme - Dark Mode */
+    --background: 15 23 42;
+    --foreground: 248 250 252;
+    
+    --card: 30 41 59;
+    --card-foreground: 248 250 252;
+    
+    --popover: 30 41 59;
+    --popover-foreground: 248 250 252;
+    
+    /* Mathematical color palette - Dark Mode */
+    --primary: 129 140 248; /* Brighter indigo for dark theme */
+    --primary-foreground: 15 23 42;
+    --primary-glow: 165 180 252;
+    --primary-variant: 99 102 241;
+    
+    --secondary: 51 65 85;
+    --secondary-foreground: 248 250 252;
+    
+    --muted: 30 41 59;
+    --muted-foreground: 148 163 184;
+    
+    --accent: 196 181 253; /* Lighter purple for dark theme */
+    --accent-foreground: 15 23 42;
+    --accent-variant: 168 85 247;
+    
+    --destructive: 239 68 68;
+    --destructive-foreground: 255 255 255;
+    
+    --border: 51 65 85;
+    --input: 30 41 59;
+    --ring: 129 140 248;
+    
+    /* Mathematical theme enhancements - Dark */
+    --math-gold: 251 191 36;
+    --math-cyan: 34 211 238;
+    --math-emerald: 52 211 153;
+    --math-rose: 251 113 133;
+    
+    /* Chat specific colors - Dark */
+    --chat-user: 139 92 246;
+    --chat-user-foreground: 255 255 255;
+    --chat-assistant: 30 41 59;
+    --chat-assistant-foreground: 248 250 252;
+    --chat-input: 30 41 59;
+    --chat-input-border: 51 65 85;
+    
+    /* Sidebar colors - Dark */
+    --sidebar-background: 15 23 42;
+    --sidebar-foreground: 248 250 252;
+    --sidebar-primary: 139 92 246;
+    --sidebar-primary-foreground: 255 255 255;
+    --sidebar-accent: 30 41 59;
+    --sidebar-accent-foreground: 248 250 252;
+    --sidebar-border: 51 65 85;
+    --sidebar-ring: 139 92 246;
+    
+    /* Mathematical Gradients - Dark */
+    --gradient-primary: linear-gradient(135deg, rgb(129 140 248), rgb(165 180 252));
+    --gradient-secondary: linear-gradient(135deg, rgb(196 181 253), rgb(168 85 247));
+    --gradient-chat: linear-gradient(135deg, rgb(129 140 248 / 0.12), rgb(165 180 252 / 0.06));
+    --gradient-glow: linear-gradient(135deg, rgb(129 140 248 / 0.4), rgb(165 180 252 / 0.3));
+    --gradient-math: linear-gradient(135deg, rgb(129 140 248), rgb(196 181 253), rgb(34 211 238));
+    --gradient-formula: linear-gradient(90deg, rgb(251 191 36 / 0.15), rgb(52 211 153 / 0.15));
+    
+    /* Mathematical Shadows - Dark */
+    --shadow-elegant: 0 12px 35px -8px rgb(129 140 248 / 0.4);
+    --shadow-glow: 0 0 45px rgb(165 180 252 / 0.5);
+    --shadow-chat: 0 3px 12px rgb(0 0 0 / 0.4);
+    --shadow-formula: 0 8px 25px -5px rgb(196 181 253 / 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    overflow: hidden; /* Prevent body scroll since we have chat scroll */
+    background-image: 
+      radial-gradient(circle at 20% 80%, rgb(99 102 241 / 0.03) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, rgb(168 85 247 / 0.03) 0%, transparent 50%),
+      radial-gradient(circle at 40% 40%, rgb(6 182 212 / 0.02) 0%, transparent 50%);
+  }
+
+  /* Custom scrollbar styles */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: rgb(var(--muted));
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgb(var(--border));
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgb(var(--primary));
+  }
+
+  /* Custom selection styles */
+  ::selection {
+    background: rgb(var(--primary) / 0.2);
+  }
+
+  /* Code block improvements */
+  pre[class*="language-"] {
+    margin: 0 !important;
+    border-radius: 0.5rem !important;
+  }
+
+  /* Smooth animations for all interactive elements */
+  button, a, [role="button"] {
+    transition: var(--transition-smooth);
+  }
+  
+  /* Mathematical formula styling */
+  .math-formula {
+    font-family: 'Computer Modern', 'Latin Modern Math', serif;
+    font-variant-numeric: oldstyle-nums;
+  }
+  
+  /* Enhanced mathematical symbols */
+  .math-symbol {
+    font-weight: 500;
+    letter-spacing: 0.02em;
+  }
+  
+  /* Glassmorphism effects for mathematical elements */
+  .glass-math {
+    backdrop-filter: blur(12px);
+    background: rgb(255 255 255 / 0.05);
+    border: 1px solid rgb(255 255 255 / 0.1);
+  }
+  
+  .dark .glass-math {
+    background: rgb(0 0 0 / 0.05);
+    border: 1px solid rgb(255 255 255 / 0.05);
+  }
+}
