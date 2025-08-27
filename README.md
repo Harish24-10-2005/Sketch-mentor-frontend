@@ -171,10 +171,3 @@ If deploying frontend separately from backend origin, ensure backend CORS allows
 * Shareable permalinks for generated visuals/videos.
 
 ---
-
-## 14. License
-Define your project license (MIT / Apache-2.0 / Proprietary) here.
-
----
-
-**Contributing:** Follow conventional commits, open a PR with a concise description & screenshots for UI changes.
